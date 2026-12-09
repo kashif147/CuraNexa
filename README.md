@@ -33,6 +33,9 @@ To reset demo data, clear the site's local storage (`cnx-db-v1`).
 | Arrival board | Arrive, DNA, allocate pooled bookings, call in, complete; waiting from actual arrival | 04 SCH-07 |
 | Waiting list | Add with authorised priority, offer free slot (competing offers expire atomically), accept/decline, remove with reason | 04-FR-02/04 |
 | Bloods | Bloods clinic list, "order missing" flag, link lab orders | 05 BLD-01 |
+| OOH call intake | Capture call, send to nurse queue, or direct transmit to a centre with or without an appointment where the provider profile allows (off for WestDoc; never for Emergency) | 06, OOH FR-01..04, OOH-AT21..23 |
+| OOH shared queues | Nurse, despatch, centre, GP and tracking queues filtered across centres; case drawer with lock, arrive, DNA, despatch to centre or mobile GP, start consultation, timeline | 04-FR-05, 06 |
+| Mobile GP dispatch | Each GP's current and next centre from the roster, coverage, consultation in progress, assigned visits; a GP cannot be in two consultations at once | 04, 17 |
 
 Screens not built yet show their planned phase and requirement IDs in the navigation.
 

@@ -38,10 +38,7 @@ export const NAV: { group: string; items: NavItem[] }[] = [
 
 export const PLANNED: Record<string, { phase: string; reqs: string[]; summary: string }> = {
   '/tasks': { phase: 'P3', reqs: ['05-FR-01', '08', '09'], summary: 'Personal and team task inbox with ownership, ageing and handover.' },
-  '/ooh/intake': { phase: 'P2', reqs: ['06', 'OOH FR-01..04', 'V3-AT'], summary: 'Call intake with direct transmit to a treatment centre, with or without an appointment, per provider configuration.' },
-  '/ooh/queues': { phase: 'P2', reqs: ['04-FR-05', '06', 'OOH FR-05..07'], summary: 'Shared nurse, despatch, centre and GP queues filtered across centres; waiting time from actual queue entry.' },
   '/ooh/centre-board': { phase: 'P2', reqs: ['04 Centre board', 'OOH FR-10'], summary: 'Booked and unbooked cases, triage status, duty GP status and current site.' },
-  '/ooh/dispatch': { phase: 'P2', reqs: ['17', '04-FR-05'], summary: 'Allocate home visits to mobile GPs covering several centres; one place at a time.' },
   '/ooh/roster': { phase: 'P2', reqs: ['17'], summary: 'Duty roster and multi-centre shifts.' },
   '/nurse': { phase: 'P1', reqs: ['05 NUR-01..04'], summary: 'Independent nurse assessment templates, observations, handover to GP.' },
   '/results': { phase: 'P3', reqs: ['08', '05 BLD-06'], summary: 'Results inbox, sign-off and covering results owner.' },

@@ -454,6 +454,9 @@ export function startConsultation(t: Tx, caseId: string, opts: { responsibleGpId
   const responsible = isGp ? t.ctx.userId : opts.responsibleGpId;
   if (!responsible) throw new ValidationError('Delegated consultation entry requires the responsible GP');
   if (!isGp && !['ooh_receptionist', 'despatcher'].includes(t.ctx.role)) throw new AccessDenied('Not permitted');
+  // Req 04 scheduling domain: a GP can cover several centres but cannot be in two consultations at once.
+  const busy = t.list('cases', (x) => x.id !== caseId && x.state === 'in_consultation' && x.assignedGpId === responsible);
+  if (busy.length) throw new ConflictError(`${t.db.staff[responsible]?.name ?? responsible} is already in consultation on case ${busy.map((b) => b.caseNumber).join(', ')}`, ['gp_busy']);
   const encId = t.id('ENC');
   const enc: Encounter = t.insert('encounters', {
     id: encId, patientId: c.patientId, mode: 'ooh', type: c.caseType === 'Home Visit' ? 'ooh_home_visit' : c.caseType === 'Doctor Advice' ? 'ooh_advice' : 'ooh_centre',
@@ -609,3 +612,37 @@ export function addSpecialNote(t: Tx, patientId: string, note: { title: string; 
 }
 
 export function waitMinutes(nowIso: string, c: OOHCase) { return Math.max(0, Math.round((Date.parse(nowIso) - Date.parse(c.queueEnteredAt)) / 60000)); }
+
+// ---------- Mobile GP board (req 04 "Centre board", req 17 multi-centre shifts) ----------
+export interface GpBoardRow {
+  gpId: string; name: string; coverType?: string;
+  currentShift?: { siteId: string; start: string; end: string; shiftType: string };
+  nextShift?: { siteId: string; start: string; end: string; shiftType: string };
+  coverageSiteIds: string[];
+  inConsultation?: string; // case number
+  assigned: OOHCase[]; // home visits / advice calls assigned and not yet closed
+  status: 'off_duty' | 'available' | 'busy';
+}
+
+export function gpBoard(t: Tx): GpBoardRow[] {
+  t.require('case.view', 'case');
+  const now = t.now;
+  const gps = Object.values(t.db.staff).filter((s) => s.active && s.assignments.some((a) => a.tenantId === t.ctx.tenantId && a.role === 'ooh_gp'));
+  return gps.map((g): GpBoardRow => {
+    const shifts = t.list('shifts', (s) => s.staffId === g.id).sort((a, b) => a.start.localeCompare(b.start));
+    const current = shifts.find((s) => s.start <= now && s.end > now);
+    const next = shifts.find((s) => s.start > now);
+    const assignment = g.assignments.find((a) => a.tenantId === t.ctx.tenantId && a.role === 'ooh_gp');
+    const active = t.list('cases', (c) => c.assignedGpId === g.id && ['gp_advice', 'home_visit', 'in_consultation', 'passed'].includes(c.state));
+    const consult = active.find((c) => c.state === 'in_consultation');
+    return {
+      gpId: g.id, name: g.name, coverType: assignment?.coverType,
+      currentShift: current && { siteId: current.siteId, start: current.start, end: current.end, shiftType: current.shiftType },
+      nextShift: next && { siteId: next.siteId, start: next.start, end: next.end, shiftType: next.shiftType },
+      coverageSiteIds: [...new Set([...(assignment?.siteIds ?? []), ...shifts.map((s) => s.siteId)])],
+      inConsultation: consult?.caseNumber,
+      assigned: active.filter((c) => c.state !== 'in_consultation'),
+      status: !current ? 'off_duty' : consult ? 'busy' : 'available',
+    };
+  }).sort((a, b) => (a.status === 'off_duty' ? 1 : 0) - (b.status === 'off_duty' ? 1 : 0) || a.name.localeCompare(b.name));
+}

@@ -88,6 +88,9 @@ import { ArrivalsPage } from './pages/schedule/ArrivalsPage';
 import { WaitlistPage } from './pages/schedule/WaitlistPage';
 import { BloodsPage } from './pages/schedule/BloodsPage';
 import { PlannedPage } from './pages/planned';
+import { IntakePage } from './pages/ooh/IntakePage';
+import { QueuesPage } from './pages/ooh/QueuesPage';
+import { DispatchPage } from './pages/ooh/DispatchPage';
 
 const GROUP_ICON: Record<string, ReactNode> = {
   Work: <HomeOutlined />, Scheduling: <CalendarOutlined />, 'OOH operations': <PhoneOutlined />, Clinical: <MedicineBoxOutlined />,
@@ -184,6 +187,9 @@ export function App() {
                   <Route path="/schedule/arrivals" element={<ArrivalsPage />} />
                   <Route path="/schedule/waitlist" element={<WaitlistPage />} />
                   <Route path="/schedule/bloods" element={<BloodsPage />} />
+                  <Route path="/ooh/intake" element={<IntakePage />} />
+                  <Route path="/ooh/queues" element={<QueuesPage />} />
+                  <Route path="/ooh/dispatch" element={<DispatchPage />} />
                   {Object.keys(PLANNED).map((to) => <Route key={to} path={to} element={<PlannedPage path={to} />} />)}
                   <Route path="*" element={<Card>Page not found. <NavLink to="/home">Go to My work</NavLink></Card>} />
                 </Routes>
