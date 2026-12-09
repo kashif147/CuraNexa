@@ -1,0 +1,7052 @@
+[
+{
+"sheet": "CallTaker",
+"row": 3,
+"menu": "Home",
+"subMenu": "My Profile",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 5,
+"menu": null,
+"subMenu": "Search Staff",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 6,
+"menu": null,
+"subMenu": "Appointment Diary",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 7,
+"menu": null,
+"subMenu": "Fleetmatics",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 8,
+"menu": null,
+"subMenu": "Clinical Knowledge Base",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 9,
+"menu": null,
+"subMenu": "GMS Verification",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 10,
+"menu": null,
+"subMenu": "Instant Message",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 11,
+"menu": null,
+"subMenu": "Tr. Centre Dashboard",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 12,
+"menu": null,
+"subMenu": "My Workload",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 13,
+"menu": null,
+"subMenu": "WestDoc Directory",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 14,
+"menu": null,
+"subMenu": "SouthDoc Directory",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 15,
+"menu": "Patient",
+"subMenu": "Search Patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 16,
+"menu": null,
+"subMenu": "Call Taker",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 17,
+"menu": null,
+"subMenu": "Call Taker Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 18,
+"menu": null,
+"subMenu": "Case Tracking",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 19,
+"menu": null,
+"subMenu": "Amalgamate",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 20,
+"menu": null,
+"subMenu": "Change Shift Type",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 21,
+"menu": null,
+"subMenu": "Close Case",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 22,
+"menu": null,
+"subMenu": "Patient Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 23,
+"menu": "Duty Roster",
+"subMenu": "Duty Detail",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 24,
+"menu": null,
+"subMenu": "Daily List",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 25,
+"menu": null,
+"subMenu": "Tr.Centre Time Template",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 26,
+"menu": null,
+"subMenu": "Tr. Centre Rota",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 27,
+"menu": null,
+"subMenu": "Rota Export",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 28,
+"menu": null,
+"subMenu": "Define Shift",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 29,
+"menu": "Communication",
+"subMenu": "None Surgery History",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 30,
+"menu": null,
+"subMenu": "Tr Centre Fax History",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 31,
+"menu": null,
+"subMenu": "Message Queue",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 32,
+"menu": "Administration",
+"subMenu": "Treatment Centre",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 33,
+"menu": null,
+"subMenu": "Logged in Users",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 34,
+"menu": null,
+"subMenu": "IM Group",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 35,
+"menu": null,
+"subMenu": "Duty Station",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 36,
+"menu": "Email",
+"subMenu": "Inbox",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 37,
+"menu": null,
+"subMenu": "Sent Mails",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 38,
+"menu": null,
+"subMenu": "Deleted Mails",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 39,
+"menu": null,
+"subMenu": "Compose",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 40,
+"menu": null,
+"subMenu": "Reply",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 41,
+"menu": null,
+"subMenu": "Reply All",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 42,
+"menu": null,
+"subMenu": "Gforward",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 43,
+"menu": null,
+"subMenu": "Delete",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 44,
+"menu": null,
+"subMenu": "Send Receive",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 45,
+"menu": null,
+"subMenu": "Filters",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 46,
+"menu": null,
+"subMenu": "Folders",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 48,
+"menu": "Call Taker Queue",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "CallTaker",
+"row": 49,
+"menu": "Columns",
+"subMenu": "Information",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "CallTaker",
+"row": 50,
+"menu": "Locked By",
+"subMenu": "Showing if the case is locked by any user",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 51,
+"menu": "Lock",
+"subMenu": "Check box showing the case is lock",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 52,
+"menu": "Case No.",
+"subMenu": "Showing case number",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 53,
+"menu": "Multi",
+"subMenu": "Letter M showng highlighted with green if the call is the part of multi call",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 54,
+"menu": "Priority",
+"subMenu": "showing the Priority of the call",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 55,
+"menu": "Waiting Time",
+"subMenu": "Showing how long the call is waiting in this Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 56,
+"menu": "Patient Name",
+"subMenu": "Name of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 57,
+"menu": "Address",
+"subMenu": "Address of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 58,
+"menu": "Call Back No",
+"subMenu": "Phone number where we need to call the patient back",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 59,
+"menu": "Post Code",
+"subMenu": "Post code of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 60,
+"menu": "Area",
+"subMenu": "Showing the county",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 61,
+"menu": "Age",
+"subMenu": "Showing the age of the patient in Years and in months",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 62,
+"menu": "Complaints",
+"subMenu": "Showing the Presenting Condition",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 63,
+"menu": "Caller",
+"subMenu": "Showing the name of the person if caller is not the Patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 64,
+"menu": "Last attempt",
+"subMenu": "Showing the Date and time when the nurse have tried to call the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 65,
+"menu": "Call Back Count",
+"subMenu": "Showing how many time the call attempt was made",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 66,
+"menu": "Last Call Time",
+"subMenu": "Time and Date of the call when received",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 67,
+"menu": "Call Taker",
+"subMenu": "Name of the call Taker",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 68,
+"menu": "Call Taker Assesment",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "CallTaker",
+"row": 69,
+"menu": "Section",
+"subMenu": "Sub Section",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "CallTaker",
+"row": 70,
+"menu": "Search By / Unknown",
+"subMenu": "Date Of Birth",
+"col3": "User should be able to search a patient by his DOB",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 71,
+"menu": null,
+"subMenu": "Name",
+"col3": "User should be able to search a patient by his Name",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 72,
+"menu": null,
+"subMenu": "Address",
+"col3": "User should be able to search a patient by his Address",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 73,
+"menu": null,
+"subMenu": "Call Back Number",
+"col3": "User should be able to search a patient by his Call Back Number",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 74,
+"menu": null,
+"subMenu": "Mobile Number",
+"col3": "User should be able to search a patient by his Mobile Number",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 75,
+"menu": null,
+"subMenu": "Home Number",
+"col3": "User should be able to search a patient by his Home Number",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 76,
+"menu": null,
+"subMenu": "Contact Number",
+"col3": "User should be able to search a patient by his Contact Number",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 77,
+"menu": null,
+"subMenu": "Quick Search",
+"col3": "User should be able to search a patient by his Date Of Birth, Name, Address, Call Back Number,Mobile Number,  Home Number and Contact Number",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 78,
+"menu": "Demographics",
+"subMenu": "Forename",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 79,
+"menu": null,
+"subMenu": "Surename",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 80,
+"menu": null,
+"subMenu": "Gender",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 81,
+"menu": null,
+"subMenu": "Date Of Birth",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 82,
+"menu": null,
+"subMenu": "Age",
+"col3": "Conditional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 83,
+"menu": null,
+"subMenu": "Flag This Patient",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 84,
+"menu": null,
+"subMenu": "PPS Number",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 85,
+"menu": null,
+"subMenu": "Unknown",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 86,
+"menu": null,
+"subMenu": "Approximate",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 87,
+"menu": "Home Location/Current Location",
+"subMenu": "Line 1",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 88,
+"menu": null,
+"subMenu": "Line 2",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 89,
+"menu": null,
+"subMenu": "Line 3",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 90,
+"menu": null,
+"subMenu": "Line 4",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 91,
+"menu": null,
+"subMenu": "Line 5",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 92,
+"menu": null,
+"subMenu": "Eircode",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 93,
+"menu": null,
+"subMenu": "Postcode",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 94,
+"menu": null,
+"subMenu": "Set to Current Location",
+"col3": "Need to be checked if the home location is not a current location",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 95,
+"menu": null,
+"subMenu": "Billing Address",
+"col3": "Check in by default",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 96,
+"menu": "Contact",
+"subMenu": "Home",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 97,
+"menu": null,
+"subMenu": "Mobile",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 98,
+"menu": null,
+"subMenu": "Other",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 99,
+"menu": null,
+"subMenu": "Call Back",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 100,
+"menu": null,
+"subMenu": "Email",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 101,
+"menu": "Medical Cover",
+"subMenu": "Insurance Type",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 102,
+"menu": null,
+"subMenu": "Cover Type",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 103,
+"menu": null,
+"subMenu": "Card No.",
+"col3": "Optional, Button avalibale to verify the Medical Card",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 104,
+"menu": null,
+"subMenu": "GMS Expiry",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 105,
+"menu": "Doctor",
+"subMenu": "Status",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 106,
+"menu": null,
+"subMenu": "Doctor",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 107,
+"menu": null,
+"subMenu": "Surgery",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 108,
+"menu": "Caller is Patient",
+"subMenu": "Call Date",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 109,
+"menu": null,
+"subMenu": "Call Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 110,
+"menu": null,
+"subMenu": "Name",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 111,
+"menu": null,
+"subMenu": "Contact No.",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 112,
+"menu": null,
+"subMenu": "Relationship",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 113,
+"menu": null,
+"subMenu": "Presenting Cond.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 114,
+"menu": null,
+"subMenu": "Othe Symptoms",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 115,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 116,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 117,
+"menu": null,
+"subMenu": "Priority Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 118,
+"menu": "Caller is not Patient",
+"subMenu": "Call Date",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 119,
+"menu": null,
+"subMenu": "Call Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 120,
+"menu": null,
+"subMenu": "Name",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 121,
+"menu": null,
+"subMenu": "Contact No.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 122,
+"menu": null,
+"subMenu": "Relationship",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 123,
+"menu": null,
+"subMenu": "Presenting Cond.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 124,
+"menu": null,
+"subMenu": "Othe Symptoms",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 125,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 126,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 127,
+"menu": null,
+"subMenu": "Priority Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 128,
+"menu": "Multi Call Information",
+"subMenu": "Patient Name",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 129,
+"menu": null,
+"subMenu": "Age",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 130,
+"menu": null,
+"subMenu": "Gender",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 131,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 132,
+"menu": null,
+"subMenu": "Garda Station Id",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 133,
+"menu": "Nurse Advice",
+"subMenu": "Call Taker can send the case to nurse Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 134,
+"menu": "Multi Patient",
+"subMenu": "Call Taker can use this to add multi calls",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 135,
+"menu": "Finish Case",
+"subMenu": "Call Taker can finish the case without saving",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 136,
+"menu": "Clear Case",
+"subMenu": "Call Taker can clear the case and start new",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 137,
+"menu": "Finish Case",
+"subMenu": "Call Taker can use this to manage duplicates",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 138,
+"menu": "Transmit",
+"subMenu": "Call Taker can send the case directly to Treatmant Centre",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "CallTaker",
+"row": 139,
+"menu": "Test Case",
+"subMenu": "Can be use to make the case as test",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 140,
+"menu": "Send Outcome to Own GP",
+"subMenu": "Check in by Default",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "CallTaker",
+"row": 141,
+"menu": "Emergency Calls",
+"subMenu": "There is an Emergency Call Flow which will automatically assign an Emergency Call to an available nurse. All other calls are selected at the discretion of the Nurse.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 3,
+"menu": "Home",
+"subMenu": "My Profile",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 4,
+"menu": null,
+"subMenu": "Search Staff",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 5,
+"menu": null,
+"subMenu": "Message Board",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 6,
+"menu": null,
+"subMenu": "Appointment Diary",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 7,
+"menu": null,
+"subMenu": "Directory",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 8,
+"menu": null,
+"subMenu": "Covid-19 Referral",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 9,
+"menu": null,
+"subMenu": "My Workload",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 10,
+"menu": null,
+"subMenu": "Fleetmatic",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Nurse",
+"row": 11,
+"menu": null,
+"subMenu": "Clinical Knowledge Base",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 12,
+"menu": null,
+"subMenu": "Instant Messenger",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 13,
+"menu": null,
+"subMenu": "Tr Centre Dasboard",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 14,
+"menu": "Patient",
+"subMenu": "Search Patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 15,
+"menu": null,
+"subMenu": "Nurse Triage Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 16,
+"menu": null,
+"subMenu": "Close Cases",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 17,
+"menu": null,
+"subMenu": "Case Tracking",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 18,
+"menu": null,
+"subMenu": "Patient queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 19,
+"menu": null,
+"subMenu": "Search Special Notes",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 20,
+"menu": null,
+"subMenu": "Call Taker Queue",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 21,
+"menu": "Duty Roster",
+"subMenu": "Daily List",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 22,
+"menu": null,
+"subMenu": "Rota Sheets(8to9)",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Nurse",
+"row": 23,
+"menu": "Communication",
+"subMenu": "None Surgery History",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 24,
+"menu": null,
+"subMenu": "Message Queue",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 25,
+"menu": null,
+"subMenu": "TR. Centre Fax History",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 26,
+"menu": "Email",
+"subMenu": "Inbox",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 27,
+"menu": null,
+"subMenu": "Sent mails",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 28,
+"menu": null,
+"subMenu": "Deleted mails",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 29,
+"menu": null,
+"subMenu": "Compose",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 30,
+"menu": null,
+"subMenu": "Reply",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 31,
+"menu": null,
+"subMenu": "Reply all",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 32,
+"menu": null,
+"subMenu": "Forward",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 33,
+"menu": null,
+"subMenu": "Deleted mails",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 34,
+"menu": null,
+"subMenu": "Send Receive",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 35,
+"menu": null,
+"subMenu": "Filters",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 36,
+"menu": null,
+"subMenu": "Folders",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 37,
+"menu": null,
+"subMenu": "Groups",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 38,
+"menu": "Nurse Queue",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "Nurse",
+"row": 39,
+"menu": "Columns",
+"subMenu": "Information",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "Nurse",
+"row": 40,
+"menu": "Locked By",
+"subMenu": "Showing if the case is locked by any user",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 41,
+"menu": "Lock",
+"subMenu": "Check box showing the case is lock",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 42,
+"menu": "Case No.",
+"subMenu": "Showing case number",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 43,
+"menu": "Multi",
+"subMenu": "Letter M showng highlighted with green if the call is the part of multi call",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 44,
+"menu": "Priority",
+"subMenu": "showing the Priority of the call",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 45,
+"menu": "Waiting Time",
+"subMenu": "Showing how long the call is waiting in this Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 46,
+"menu": "Patient Name",
+"subMenu": "Name of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 47,
+"menu": "Address",
+"subMenu": "Address of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 48,
+"menu": "Call Back No.",
+"subMenu": "Phone number where we need to call the patient back",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 49,
+"menu": "Post Code",
+"subMenu": "Post code of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 50,
+"menu": "Area",
+"subMenu": "Showing the county",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 51,
+"menu": "Age",
+"subMenu": "Showing the age of the patient in Years and in months",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 52,
+"menu": "Complaints",
+"subMenu": "Showing the Presenting Condition",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 53,
+"menu": "Caller",
+"subMenu": "Showing the name of the person if caller is not the Patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 54,
+"menu": "Call Time",
+"subMenu": "Showing Date and Time when call was made",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 55,
+"menu": "Last Attempt",
+"subMenu": "Showing the Date and time when the nurse have tried to call the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 56,
+"menu": "Call Back Count",
+"subMenu": "Showing how many time the call attempt was made",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 57,
+"menu": "Last Call Time",
+"subMenu": "Time and Date of the call when received",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 58,
+"menu": "Re-Triage Reason",
+"subMenu": "Showing the reason if the nusre have triage this patient  twice",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 59,
+"menu": "Call Taker",
+"subMenu": "Name of the call Taker",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 60,
+"menu": "Nurse Assesment",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "Nurse",
+"row": 61,
+"menu": "Section",
+"subMenu": "Sub Section",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "Nurse",
+"row": 62,
+"menu": "Call Taker Notes",
+"subMenu": "Here nurse can see call taker notes",
+"col3": "Optional, Sholud display any call taker notes",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 63,
+"menu": "1. Nurse Assesment",
+"subMenu": "Mark Avaliable",
+"col3": "Optional, Nurse have an option to mark herself/himself temporarily Unavaliable for Emergency case",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 64,
+"menu": null,
+"subMenu": "Start Time and Finish Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 65,
+"menu": null,
+"subMenu": "Symptoms",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 66,
+"menu": null,
+"subMenu": "Characteristic",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 67,
+"menu": null,
+"subMenu": "Past Medical History",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 68,
+"menu": null,
+"subMenu": "Onset",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 69,
+"menu": null,
+"subMenu": "Location",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 70,
+"menu": null,
+"subMenu": "Aggravation",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 71,
+"menu": null,
+"subMenu": "Relieving",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 72,
+"menu": null,
+"subMenu": "Additional Notes",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 73,
+"menu": null,
+"subMenu": "Allergy: NKDA, Allergy and Unknown",
+"col3": "Required, Once click on Allergy a list of allergies will open and nurse can select the allergies",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 74,
+"menu": null,
+"subMenu": "Current Medication",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 75,
+"menu": null,
+"subMenu": "Additional Notes",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 76,
+"menu": "1.1 Finish as Nurse Advice",
+"subMenu": "Priority",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 77,
+"menu": null,
+"subMenu": "Outcome",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 78,
+"menu": null,
+"subMenu": "Other",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 79,
+"menu": "1.2 Forward to Treatment Centre",
+"subMenu": "Case Type",
+"col3": "Requierd and can be changed if needed",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 80,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Can be updated if required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 81,
+"menu": null,
+"subMenu": "Preferred TC",
+"col3": "Showing Preferred TC",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Nurse",
+"row": 82,
+"menu": null,
+"subMenu": "Despatch/Transmit",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 83,
+"menu": null,
+"subMenu": "Appt Date",
+"col3": "Set by default",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 84,
+"menu": null,
+"subMenu": "Address",
+"col3": "Address for the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 85,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Any comment added while book the appointment",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 86,
+"menu": null,
+"subMenu": "Assigned TC",
+"col3": "Where the actual appointment is booked",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 87,
+"menu": null,
+"subMenu": "Phone No.",
+"col3": "TC phone no.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 88,
+"menu": null,
+"subMenu": "Fax No.",
+"col3": "TC fax no.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 89,
+"menu": null,
+"subMenu": "Direction",
+"col3": "Direction for the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 90,
+"menu": null,
+"subMenu": "Lat Long.",
+"col3": "Lat and long for TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 91,
+"menu": null,
+"subMenu": "Save",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 92,
+"menu": null,
+"subMenu": "Save&Close Button",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 93,
+"menu": null,
+"subMenu": "Find Button",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 94,
+"menu": "2. Rapid Triage",
+"subMenu": "Start Time and Finish Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 95,
+"menu": null,
+"subMenu": "Symptoms",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 96,
+"menu": null,
+"subMenu": "Past Medical History",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 97,
+"menu": null,
+"subMenu": "Characteristic",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 98,
+"menu": null,
+"subMenu": "Allergy: NKDA, Allergy and Unknown",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 99,
+"menu": null,
+"subMenu": "Onset",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 100,
+"menu": null,
+"subMenu": "Current Medication",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 101,
+"menu": null,
+"subMenu": "Additional Notes",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 102,
+"menu": null,
+"subMenu": "Check Box: Patient advised to bring list of Medication, Vaccination, Allergies and Medical History",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 103,
+"menu": "2.1 Finish as Nurse Advice",
+"subMenu": "Priority",
+"col3": "Requierd, Can be updated if required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 104,
+"menu": null,
+"subMenu": "Outcome",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 105,
+"menu": null,
+"subMenu": "Other",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 106,
+"menu": "2.2  Forward to Treatment Centre",
+"subMenu": "Case Type",
+"col3": "Required, can be changed if needed",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 107,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Can be updated if required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 108,
+"menu": null,
+"subMenu": "Preferred TC",
+"col3": "Required, Showing Preferred TC",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Nurse",
+"row": 109,
+"menu": null,
+"subMenu": "Despatch/Transmit",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 110,
+"menu": null,
+"subMenu": "Appt Date",
+"col3": "Required, Set by default",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 111,
+"menu": null,
+"subMenu": "Address",
+"col3": "Required, Address for the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 112,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Optional, Any comment added while book the appointment",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 113,
+"menu": null,
+"subMenu": "Find Button",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 114,
+"menu": null,
+"subMenu": "Assigned TC",
+"col3": "Required, Where the actual appointment is booked",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 115,
+"menu": null,
+"subMenu": "Phone No.",
+"col3": "Required, TC phone no.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 116,
+"menu": null,
+"subMenu": "Fax No.",
+"col3": "Required, TC fax no.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 117,
+"menu": null,
+"subMenu": "Direction",
+"col3": "Required, Direction for the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 118,
+"menu": null,
+"subMenu": "Lat Long.",
+"col3": "Required, Lat and long for TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 119,
+"menu": null,
+"subMenu": "Save",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 120,
+"menu": null,
+"subMenu": "Save&Close Button",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 121,
+"menu": "Diagnostics",
+"subMenu": "Case No",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Nurse",
+"row": 122,
+"menu": null,
+"subMenu": "Diagnostic Test",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 123,
+"menu": null,
+"subMenu": "Date Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 124,
+"menu": null,
+"subMenu": "Clinician",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 125,
+"menu": null,
+"subMenu": "Location",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 126,
+"menu": "Referral Details",
+"subMenu": "Referral Date",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 127,
+"menu": null,
+"subMenu": "Hospital",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 128,
+"menu": null,
+"subMenu": "Email",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 129,
+"menu": null,
+"subMenu": "Referral To",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 130,
+"menu": null,
+"subMenu": "Referral Details",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 131,
+"menu": "3. Case History",
+"subMenu": "Case Date From",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 132,
+"menu": null,
+"subMenu": "Case Date To",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 133,
+"menu": null,
+"subMenu": "Case No.",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 134,
+"menu": null,
+"subMenu": "Clinician",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 135,
+"menu": null,
+"subMenu": "Recent 10 cases",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 136,
+"menu": null,
+"subMenu": "All Case",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 137,
+"menu": null,
+"subMenu": "Search",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 138,
+"menu": null,
+"subMenu": "Reset",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 139,
+"menu": null,
+"subMenu": "Close",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 140,
+"menu": "3.1 Case History Search Columns",
+"subMenu": "Case No.",
+"col3": "Required, Displaying the case no.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 141,
+"menu": null,
+"subMenu": "Case Date",
+"col3": "Required, Displaying the case date.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 142,
+"menu": null,
+"subMenu": "Presenting Condition",
+"col3": "Required, Displaying the presenting condition.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 143,
+"menu": null,
+"subMenu": "Case Type",
+"col3": "Required, Displaying the case type.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 144,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Required, Displaying the priority\n of the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 145,
+"menu": null,
+"subMenu": "Location",
+"col3": "Required, Displaying the location of the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 146,
+"menu": null,
+"subMenu": "Clinician",
+"col3": "Required, Displaying the clinician of the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 147,
+"menu": null,
+"subMenu": "Report",
+"col3": "Required, Once clicked on this it will show the case report",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 148,
+"menu": null,
+"subMenu": "Details",
+"col3": "Required, Once click on this it will open the Nurse Assesment screen",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 149,
+"menu": null,
+"subMenu": "Receipt",
+"col3": "Required, Displaying the receipt",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 150,
+"menu": null,
+"subMenu": "Invoice",
+"col3": "Optional, Displaying the invoice",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 151,
+"menu": "Supporting Document",
+"subMenu": "View Document",
+"col3": "Optional, Can view document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 152,
+"menu": null,
+"subMenu": "Delete Document",
+"col3": "Optional, Can delete document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 153,
+"menu": null,
+"subMenu": "Associate Document",
+"col3": "Optional, Can associate document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 154,
+"menu": null,
+"subMenu": "Scan Document",
+"col3": "Optional, Can scan document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 155,
+"menu": "Case Event",
+"subMenu": "Logging all the activity",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 156,
+"menu": "Special Notes",
+"subMenu": "Showing any special note associated with this case",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 157,
+"menu": "Demographic Details",
+"subMenu": "Showing Demographice, Home/Current Location, Contact, Medical Cover, Patient GP and Surgery",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 158,
+"menu": "Call Attempts",
+"subMenu": "Contact Number",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 159,
+"menu": null,
+"subMenu": "Call Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 160,
+"menu": null,
+"subMenu": "Response",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Nurse",
+"row": 161,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 3,
+"menu": "Home",
+"subMenu": "My Profile",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 4,
+"menu": null,
+"subMenu": "Search Staff",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 5,
+"menu": null,
+"subMenu": "Message Board",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 6,
+"menu": null,
+"subMenu": "My Workload",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 7,
+"menu": null,
+"subMenu": "Appointment Diary",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 8,
+"menu": null,
+"subMenu": "Fleetmatics",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 9,
+"menu": null,
+"subMenu": "Clinical Knowledge Base",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 10,
+"menu": null,
+"subMenu": "GMS Verification",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 11,
+"menu": null,
+"subMenu": "Instant Messanger",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 12,
+"menu": null,
+"subMenu": "Directory",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 13,
+"menu": null,
+"subMenu": "Tr. Centre Dashboard",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 14,
+"menu": "Patient",
+"subMenu": "Search Patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 15,
+"menu": null,
+"subMenu": "Waiting For Despatch",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 16,
+"menu": null,
+"subMenu": "Case Tracking",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 17,
+"menu": null,
+"subMenu": "Close Case",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 18,
+"menu": null,
+"subMenu": "Amalgamate",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 19,
+"menu": null,
+"subMenu": "Patinet Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 20,
+"menu": "Duty Roster",
+"subMenu": "Define Shift",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 21,
+"menu": null,
+"subMenu": "Daily List",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 22,
+"menu": null,
+"subMenu": "Staff Time Template",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 23,
+"menu": null,
+"subMenu": "Tr.Centre Time Template",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 24,
+"menu": null,
+"subMenu": "Tr. Centre Rota",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 25,
+"menu": null,
+"subMenu": "Duty List",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 26,
+"menu": null,
+"subMenu": "Duty Details",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 27,
+"menu": null,
+"subMenu": "Rota Export",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 28,
+"menu": "Communication",
+"subMenu": "Surgery Fax History",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 29,
+"menu": null,
+"subMenu": "None Surgery History",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 30,
+"menu": null,
+"subMenu": "Message Queue",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 31,
+"menu": null,
+"subMenu": "Tr. Centre Fax History",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 32,
+"menu": null,
+"subMenu": "HL7 History",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 33,
+"menu": "Administration",
+"subMenu": "Treatment Centre",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 34,
+"menu": null,
+"subMenu": "Logged In user",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 35,
+"menu": null,
+"subMenu": "IM Group",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 36,
+"menu": null,
+"subMenu": "Employer",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 37,
+"menu": "Email",
+"subMenu": "Inbox",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 38,
+"menu": null,
+"subMenu": "Sent mails",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 39,
+"menu": null,
+"subMenu": "Deleted mails",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 40,
+"menu": null,
+"subMenu": "Compose",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 41,
+"menu": null,
+"subMenu": "Reply",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 42,
+"menu": null,
+"subMenu": "Reply all",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 43,
+"menu": null,
+"subMenu": "Forward",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 44,
+"menu": null,
+"subMenu": "Deleted mails",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 45,
+"menu": null,
+"subMenu": "Send Receive",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 46,
+"menu": null,
+"subMenu": "Filters",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 47,
+"menu": null,
+"subMenu": "Folders",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 48,
+"menu": null,
+"subMenu": "Groups",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "yes"
+},
+{
+"sheet": "Despatcher",
+"row": 51,
+"menu": "Despatcher Queue",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "Despatcher",
+"row": 52,
+"menu": "Columns",
+"subMenu": "Information",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "Despatcher",
+"row": 53,
+"menu": "Locked By",
+"subMenu": "Showing if the case is locked by any user",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 54,
+"menu": "Lock",
+"subMenu": "Check box showing the case is lock",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 55,
+"menu": "Case No.",
+"subMenu": "Showing case number",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 56,
+"menu": "Multi",
+"subMenu": "Letter M showng highlighted with green if the call is the part of multi call",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 57,
+"menu": "Priority",
+"subMenu": "Showing the Priority of the call",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 58,
+"menu": "C.T. Prority",
+"subMenu": "Showing the Prority of the case set by Call Taker",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 59,
+"menu": "Case Type",
+"subMenu": "Showing the case type of the case",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 60,
+"menu": "Patient Name",
+"subMenu": "Name of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 61,
+"menu": "Address",
+"subMenu": "Address of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 62,
+"menu": "Post Code",
+"subMenu": "Post code of the patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 63,
+"menu": "App Time",
+"subMenu": "Showing the appointment time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 64,
+"menu": "Area",
+"subMenu": "Showing the county",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 65,
+"menu": "Caller",
+"subMenu": "Showing the name of the person if caller is not the Patient",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 66,
+"menu": "Status",
+"subMenu": "Showing the status of the case",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 67,
+"menu": "Tr. Centre",
+"subMenu": "Showing the name of the Tr. Center where the case was booked",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 68,
+"menu": "Org. Group",
+"subMenu": "This set up on TR. Center Organization Group",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 69,
+"menu": "Last Consultation",
+"subMenu": "Showing how have consult the patinet last",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 70,
+"menu": "Active Time",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 71,
+"menu": "Nurse",
+"subMenu": "Showing the name of the nurse",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 74,
+"menu": "Despatch",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "Despatcher",
+"row": 75,
+"menu": "Section",
+"subMenu": "Sub Section",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "Despatcher",
+"row": 76,
+"menu": "Case Details",
+"subMenu": "View Case",
+"col3": "Required, Once click on this it will open Nurse Assesment Screen in read only format",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 77,
+"menu": null,
+"subMenu": "Name",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 78,
+"menu": null,
+"subMenu": "Case Type",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 79,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 80,
+"menu": null,
+"subMenu": "Case No.",
+"col3": "Required, Once click on this it will open View case report",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 81,
+"menu": null,
+"subMenu": "Call Taker Note",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 82,
+"menu": null,
+"subMenu": "Triage Reason",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 83,
+"menu": null,
+"subMenu": "Nurse Triage Button",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 84,
+"menu": "Destination Details",
+"subMenu": "Destination",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 85,
+"menu": null,
+"subMenu": "Receptionist",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 86,
+"menu": null,
+"subMenu": "Phone 1",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 87,
+"menu": null,
+"subMenu": "Phone 2",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 88,
+"menu": null,
+"subMenu": "Fax",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 89,
+"menu": null,
+"subMenu": "Appt Dtae",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 90,
+"menu": null,
+"subMenu": "Rota",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 91,
+"menu": null,
+"subMenu": "Active Cases",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 92,
+"menu": null,
+"subMenu": "PC",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 93,
+"menu": null,
+"subMenu": "Lag/Lat",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 94,
+"menu": null,
+"subMenu": "Direction",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 95,
+"menu": "Destinations",
+"subMenu": "Is In",
+"col3": "Required, Showing if the TC is In or Out",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 96,
+"menu": null,
+"subMenu": "Tr.Centre",
+"col3": "Required, Lis of TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 97,
+"menu": null,
+"subMenu": "Appt.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 98,
+"menu": null,
+"subMenu": "Transmit",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 99,
+"menu": null,
+"subMenu": "Fax",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 100,
+"menu": null,
+"subMenu": "Pass",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 101,
+"menu": "Duty Stations",
+"subMenu": "Duty Station",
+"col3": "Optional, Selected TC will display",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 102,
+"menu": null,
+"subMenu": "GP Name",
+"col3": "Optional, GP assigned to the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 103,
+"menu": null,
+"subMenu": "Rota",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 104,
+"menu": "Call/Other Doctor",
+"subMenu": "Passed to 2nd on",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 105,
+"menu": null,
+"subMenu": "Phone",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 106,
+"menu": null,
+"subMenu": "Address",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Despatcher",
+"row": 107,
+"menu": "Tough Books",
+"subMenu": "TRC",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 108,
+"menu": null,
+"subMenu": "Toughbook",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 109,
+"menu": null,
+"subMenu": "Tablet",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 110,
+"menu": null,
+"subMenu": "Doctor/Driver",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 111,
+"menu": null,
+"subMenu": "Logged in",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 112,
+"menu": null,
+"subMenu": "Mobile",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Despatcher",
+"row": 113,
+"menu": null,
+"subMenu": "Phone",
+"col3": "Not In Use",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 3,
+"menu": "Home",
+"subMenu": "My Profile",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 4,
+"menu": null,
+"subMenu": "My  workload",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 5,
+"menu": null,
+"subMenu": "My Prescribings",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 6,
+"menu": null,
+"subMenu": "Appointment Diary",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 7,
+"menu": null,
+"subMenu": "Clinical Knowledge Base",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 8,
+"menu": null,
+"subMenu": "Covid-19 Referral",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 9,
+"menu": null,
+"subMenu": "GMS Verification",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 10,
+"menu": null,
+"subMenu": "Instant Messenger",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 11,
+"menu": null,
+"subMenu": "Fleetmatics",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 12,
+"menu": null,
+"subMenu": "Sage Pay",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 13,
+"menu": null,
+"subMenu": "End of Shift",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 14,
+"menu": "Patient",
+"subMenu": "Gp Queue/TC queue",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 15,
+"menu": null,
+"subMenu": "Close Case/Case Details",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 16,
+"menu": "Administration",
+"subMenu": "Healthmail Directory",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 17,
+"menu": null,
+"subMenu": "IM Group",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 18,
+"menu": null,
+"subMenu": "Employer",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 19,
+"menu": "Email",
+"subMenu": "Inbox",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 20,
+"menu": null,
+"subMenu": "Sent mails",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 21,
+"menu": null,
+"subMenu": "Deleted mails",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 22,
+"menu": null,
+"subMenu": "Compose",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 23,
+"menu": null,
+"subMenu": "Reply",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 24,
+"menu": null,
+"subMenu": "Reply all",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 25,
+"menu": null,
+"subMenu": "Forward",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 26,
+"menu": null,
+"subMenu": "Deleted mails",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 27,
+"menu": null,
+"subMenu": "Send Receive",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 28,
+"menu": null,
+"subMenu": "Filters",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 29,
+"menu": null,
+"subMenu": "Folders",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 30,
+"menu": null,
+"subMenu": "Groups",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 33,
+"menu": "GP Queue",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "GP",
+"row": 34,
+"menu": "Columns",
+"subMenu": "Information",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "GP",
+"row": 35,
+"menu": "Locked By",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 36,
+"menu": "Lock",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 37,
+"menu": "Appt.Time",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 38,
+"menu": "Arrived",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 39,
+"menu": "Case No.",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 40,
+"menu": "Multi",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 41,
+"menu": "Priority",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 42,
+"menu": "Case Type",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 43,
+"menu": "Patient Name",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 44,
+"menu": "Address",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 45,
+"menu": "Call Back No.",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 46,
+"menu": "Post Code",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 47,
+"menu": "Area",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 48,
+"menu": "Age",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 49,
+"menu": "Arrival Time",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 50,
+"menu": "Complaints",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 51,
+"menu": "Caller",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 52,
+"menu": "Status",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 53,
+"menu": "Tr.Center",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 54,
+"menu": "Practitioner",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 55,
+"menu": "Call Time",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 56,
+"menu": "Last Attempt",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 57,
+"menu": "Call Back count",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 58,
+"menu": "Last Call Time",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 59,
+"menu": "Nurse",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 60,
+"menu": "Insurance Type",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 61,
+"menu": "Email",
+"subMenu": null,
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 65,
+"menu": "GP Assesment",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "GP",
+"row": 66,
+"menu": "Section",
+"subMenu": "Sub Section",
+"col3": "Requirement",
+"shannondoc": "ShannonDoc",
+"southdoc": "SouthDoc",
+"westdoc": "WestDoc"
+},
+{
+"sheet": "GP",
+"row": 67,
+"menu": "Top Grid",
+"subMenu": "Name",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 68,
+"menu": null,
+"subMenu": "DOB",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 69,
+"menu": null,
+"subMenu": "Call Back No.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 70,
+"menu": null,
+"subMenu": "GP",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 71,
+"menu": null,
+"subMenu": "GP Phone no.",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 72,
+"menu": null,
+"subMenu": "Case Type",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 73,
+"menu": null,
+"subMenu": "Address",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 74,
+"menu": null,
+"subMenu": "Mobile No.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 75,
+"menu": null,
+"subMenu": "Medical Card",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 76,
+"menu": null,
+"subMenu": "Presenting Condition",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 77,
+"menu": null,
+"subMenu": "Allergies",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 78,
+"menu": null,
+"subMenu": "PPS No",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 79,
+"menu": "Call Taker Notes",
+"subMenu": "Here GP can see call taker notes",
+"col3": "Required, Sholud display any call taker notes",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 80,
+"menu": "Nurse Assesment",
+"subMenu": "Here GP can view Nurse Assessment screen",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 81,
+"menu": "Dr Consultation",
+"subMenu": "No. of Previous Calls",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 82,
+"menu": null,
+"subMenu": "Auto Update End Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 83,
+"menu": null,
+"subMenu": "Doctor",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 84,
+"menu": null,
+"subMenu": "Confirm Doctor",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 85,
+"menu": null,
+"subMenu": "Start Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 86,
+"menu": null,
+"subMenu": "End Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 87,
+"menu": null,
+"subMenu": "Past Medical History",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 88,
+"menu": null,
+"subMenu": "Curret Medication",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 89,
+"menu": null,
+"subMenu": "Presenting Complaints",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 90,
+"menu": null,
+"subMenu": "Examination and Templete",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 91,
+"menu": null,
+"subMenu": "Allergy (NKDA, Allergy ,Unknown)",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 92,
+"menu": null,
+"subMenu": "Diagnosis",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 93,
+"menu": null,
+"subMenu": "Management & Follow Up",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 94,
+"menu": null,
+"subMenu": "Priority & Comments",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 95,
+"menu": null,
+"subMenu": "Case Type & Comments",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 96,
+"menu": null,
+"subMenu": "Outcome & Comments",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 97,
+"menu": null,
+"subMenu": "Close Case Check box",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 98,
+"menu": null,
+"subMenu": "Send Outcome to own GP",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 99,
+"menu": null,
+"subMenu": "Services",
+"col3": "Optional, Open the pop up of special servives e.g ECG test etc",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 100,
+"menu": null,
+"subMenu": "Consumables",
+"col3": "Optional, Showing a list of consumables e.g Bandages etc",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 101,
+"menu": "Medication",
+"subMenu": "Search By Trade Name, Generic Name and Private Name",
+"col3": "Required, By default Generic Name is checked",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 102,
+"menu": null,
+"subMenu": "Medicine Name",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 103,
+"menu": null,
+"subMenu": "Trade Name",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 104,
+"menu": null,
+"subMenu": "Counsel",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 105,
+"menu": null,
+"subMenu": "Warning",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 106,
+"menu": null,
+"subMenu": "Pregnancy Warning",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 107,
+"menu": null,
+"subMenu": "Breast Feeding",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 108,
+"menu": null,
+"subMenu": "Strength",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 109,
+"menu": null,
+"subMenu": "Form",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 110,
+"menu": null,
+"subMenu": "Quantity Per Dose",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 111,
+"menu": null,
+"subMenu": "No. of Days",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 112,
+"menu": null,
+"subMenu": "Frequency",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 113,
+"menu": null,
+"subMenu": "Specify Others",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 114,
+"menu": null,
+"subMenu": "Route",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 115,
+"menu": null,
+"subMenu": "Specify Others",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 116,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 117,
+"menu": null,
+"subMenu": "Save",
+"col3": "Required, By click on the save button the medicine will be saved and will show in the below grid.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 118,
+"menu": null,
+"subMenu": "e-Prescription",
+"col3": "Required, Can send Prescription via email to Pharmacy",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 119,
+"menu": null,
+"subMenu": "Print Private Prescription",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 120,
+"menu": null,
+"subMenu": "Print GMS Prescription",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 121,
+"menu": "Referral Details",
+"subMenu": "Referral Date",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 122,
+"menu": null,
+"subMenu": "Hospital",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 123,
+"menu": null,
+"subMenu": "Email",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 124,
+"menu": null,
+"subMenu": "Referral To",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 125,
+"menu": null,
+"subMenu": "Referral Details",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 126,
+"menu": null,
+"subMenu": "CIT Form",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 127,
+"menu": "Billing",
+"subMenu": "Receipt, Invoice",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 128,
+"menu": null,
+"subMenu": "GMS",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 129,
+"menu": null,
+"subMenu": "Receipt/Invoice No.",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 130,
+"menu": null,
+"subMenu": "Back Office Invoice",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 131,
+"menu": null,
+"subMenu": "Special services",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 132,
+"menu": null,
+"subMenu": "Service Amount",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 133,
+"menu": null,
+"subMenu": "Consult Amount",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 134,
+"menu": null,
+"subMenu": "Total Amount",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 135,
+"menu": null,
+"subMenu": "Status",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 136,
+"menu": null,
+"subMenu": "Send Electronic Copy",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 137,
+"menu": null,
+"subMenu": "Email",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 138,
+"menu": "Medical Certificate",
+"subMenu": "Name",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 139,
+"menu": null,
+"subMenu": "Address",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 140,
+"menu": null,
+"subMenu": "is/was suffering from and is/was unable to attend work/school",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 141,
+"menu": null,
+"subMenu": "From Date",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 142,
+"menu": null,
+"subMenu": "To Date",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 143,
+"menu": null,
+"subMenu": "Consulting Doctor",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 144,
+"menu": null,
+"subMenu": "IMC No.",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 145,
+"menu": null,
+"subMenu": "Current Date",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 146,
+"menu": null,
+"subMenu": "Print, Print review, Save, Delete and Close",
+"col3": "Required",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 147,
+"menu": "1. Case History",
+"subMenu": "Case Date From",
+"col3": "Required, Set By Default",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 148,
+"menu": null,
+"subMenu": "Case Date To",
+"col3": "Required, Set By Default",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 149,
+"menu": null,
+"subMenu": "Case No.",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 150,
+"menu": null,
+"subMenu": "Clinician",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 151,
+"menu": null,
+"subMenu": "Recent 10 cases",
+"col3": "If selcted only 10 case will show up in the search",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 152,
+"menu": null,
+"subMenu": "All Case",
+"col3": "If selcted all the case will show up in the search for this patient",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 153,
+"menu": null,
+"subMenu": "Search",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 154,
+"menu": null,
+"subMenu": "Reset",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 155,
+"menu": null,
+"subMenu": "Close",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 156,
+"menu": "1.1 Case History Search Columns",
+"subMenu": "Case No.",
+"col3": "Required, Displaying the case no.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 157,
+"menu": null,
+"subMenu": "Case Date",
+"col3": "Required, Displaying the case date.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 158,
+"menu": null,
+"subMenu": "Presenting Condition",
+"col3": "Required, Displaying the presenting condition.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 159,
+"menu": null,
+"subMenu": "Case Type",
+"col3": "Required, Displaying the case type.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 160,
+"menu": null,
+"subMenu": "Priority",
+"col3": "Required, Displaying the priority\n of the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 161,
+"menu": null,
+"subMenu": "Location",
+"col3": "Required, Displaying the location of the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 162,
+"menu": null,
+"subMenu": "Clinician",
+"col3": "Required, Displaying the clinician of the TC",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 163,
+"menu": null,
+"subMenu": "Report",
+"col3": "Required, Once clicked on this it will show the case report",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 164,
+"menu": null,
+"subMenu": "Details",
+"col3": "Required, Once click on this it will open the Nurse Assesment screen",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 165,
+"menu": null,
+"subMenu": "Receipt",
+"col3": "Required, Displaying the receipt",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 166,
+"menu": null,
+"subMenu": "Invoice",
+"col3": "Required, Displaying the invoice",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 167,
+"menu": "Supporting Document",
+"subMenu": "View Document",
+"col3": "Optional, Can view document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 168,
+"menu": null,
+"subMenu": "Delete Document",
+"col3": "Optional, Can delete document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 169,
+"menu": null,
+"subMenu": "Associate Document",
+"col3": "Optional, Can associate document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 170,
+"menu": null,
+"subMenu": "Scan Document",
+"col3": "Optional, Can scan document if any",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 171,
+"menu": "Case Event",
+"subMenu": "Logging all the activity",
+"col3": "Required, Any activity associate with this case starting from Call taker till the Gp Consult can be seen here",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 172,
+"menu": "Special Notes",
+"subMenu": "Showing any special note associated with this case",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 173,
+"menu": "Demographic Details",
+"subMenu": "Showing Demographice, Home/Current Location, Contact, Medical Cover, Patient GP and Surgery",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 174,
+"menu": "Call Attempts",
+"subMenu": "Contact Number",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 175,
+"menu": null,
+"subMenu": "Call Time",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 176,
+"menu": null,
+"subMenu": "Response",
+"col3": "Required",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 177,
+"menu": null,
+"subMenu": "Comments",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 178,
+"menu": "GMS Verification",
+"subMenu": "Gp Can verify the GMS",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 179,
+"menu": "Sage Pay",
+"subMenu": "https://live.sagepay.com/mysagepay/login.msp",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 180,
+"menu": "GMS History",
+"subMenu": "User",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 181,
+"menu": null,
+"subMenu": "Date Time",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 182,
+"menu": null,
+"subMenu": "Case No",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 183,
+"menu": null,
+"subMenu": "Cover Type",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 184,
+"menu": null,
+"subMenu": "Card No",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 185,
+"menu": null,
+"subMenu": "Expiry Date",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 186,
+"menu": null,
+"subMenu": "response",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 187,
+"menu": null,
+"subMenu": "DOB Match",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 188,
+"menu": null,
+"subMenu": "DOC no.Match",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 189,
+"menu": null,
+"subMenu": "Notes",
+"col3": "Optional",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "GP",
+"row": 190,
+"menu": "Diagnostics",
+"subMenu": "Case No.",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 191,
+"menu": null,
+"subMenu": "Diagnostic Test",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 192,
+"menu": null,
+"subMenu": "Date Time",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 193,
+"menu": null,
+"subMenu": "Clinician",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 194,
+"menu": null,
+"subMenu": "Location",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 195,
+"menu": null,
+"subMenu": "View Report",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 196,
+"menu": null,
+"subMenu": "Delete Report",
+"col3": "Optional",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "GP",
+"row": 198,
+"menu": "Medication",
+"subMenu": "AMRIC",
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 3,
+"menu": "Home",
+"subMenu": "My Profile",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 4,
+"menu": null,
+"subMenu": "Search Staff",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 5,
+"menu": null,
+"subMenu": "Appointment Diary",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 6,
+"menu": null,
+"subMenu": "Sage Pay",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 7,
+"menu": null,
+"subMenu": "GMS Verification",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 8,
+"menu": null,
+"subMenu": "End Of shift",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 9,
+"menu": null,
+"subMenu": "Covid-19 Referral",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 10,
+"menu": null,
+"subMenu": "Clinical Knowledge Base",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 11,
+"menu": null,
+"subMenu": "Instant Messenger",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 12,
+"menu": "Patient",
+"subMenu": "Call Taker",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 13,
+"menu": null,
+"subMenu": "Tr.Centre Queue",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 14,
+"menu": null,
+"subMenu": "Close Cases",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 15,
+"menu": null,
+"subMenu": "Case Tracking View",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 16,
+"menu": "Duty Roster",
+"subMenu": "Daily List",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 17,
+"menu": "Email",
+"subMenu": "Inbox",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 18,
+"menu": null,
+"subMenu": "Sent Mails",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 19,
+"menu": null,
+"subMenu": "Deleted Mails",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 20,
+"menu": null,
+"subMenu": "Compose",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 21,
+"menu": null,
+"subMenu": "Reply",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 22,
+"menu": null,
+"subMenu": "Reply All",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 23,
+"menu": null,
+"subMenu": "Gforward",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 24,
+"menu": null,
+"subMenu": "Delete",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 25,
+"menu": null,
+"subMenu": "Send Receive",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 26,
+"menu": null,
+"subMenu": "Filters",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 27,
+"menu": null,
+"subMenu": "Folders",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Receptionist & Driver",
+"row": 28,
+"menu": null,
+"subMenu": "Groups",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 3,
+"menu": "Home",
+"subMenu": "Live Dashboard",
+"col3": "1. **Summary:** This section displays the volume of calls organized by month, along with a grid that shows the number of cases for the current month, categorize",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 4,
+"menu": null,
+"subMenu": "My Profile",
+"col3": "It is used to create or update a staff member's profile with both personal details and system access configurations. It captures personal details, professional ",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 5,
+"menu": null,
+"subMenu": "Search Staff",
+"col3": "This screen allows administrators or managers to search, review, and manage staff records quickly by applying filters and viewing results in a tabular format. I",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 6,
+"menu": null,
+"subMenu": "Message Board",
+"col3": "The Message Board allows administrators to: Track which treatment centres are available or unavailable in real time. Monitor doctor availability (shift start/en",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 7,
+"menu": null,
+"subMenu": "My Prescribings",
+"col3": "On this screen, users can see which GPs have prescribed antibiotics during their shifts. This information can be exported and viewed in report form.",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Home",
+"row": 8,
+"menu": null,
+"subMenu": "My Workload",
+"col3": "On My Workload screen User can track their workload history. The Administrator has the rights to explore the work history of all users while other users can onl",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 9,
+"menu": null,
+"subMenu": "End of Shift",
+"col3": "This screen summarises all patient interactions or cases handled by various doctors during a particular shift timeframe. This screen provides a comprehensive en",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Home",
+"row": 10,
+"menu": null,
+"subMenu": "Complaints",
+"col3": "This screen allows users to search and filter complaints by date, patient, case number, or reference number. Users can export complaints by clicking on the \"Exp",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 11,
+"menu": null,
+"subMenu": "Appointment Diary",
+"col3": "Appointment Diary is used to manage and view patient appointments, blocked time slots, Update Appointment Diary and view availability for a specific location. T",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 12,
+"menu": null,
+"subMenu": "COVID-19 Referral",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 13,
+"menu": null,
+"subMenu": "Westdoc Directory",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 14,
+"menu": null,
+"subMenu": "SouthDoc Directory",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Home",
+"row": 15,
+"menu": null,
+"subMenu": "Shannon Doc Directory",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Home",
+"row": 16,
+"menu": null,
+"subMenu": "Fleetmatics",
+"col3": "The User is allowed to browse the Fleetmatics URL from here.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Home",
+"row": 17,
+"menu": null,
+"subMenu": "Clinical Knowledge Base",
+"col3": "The User is allowed to browse Clinical Knowledge Base URL from here.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 18,
+"menu": null,
+"subMenu": "Sage Pay",
+"col3": "By clicking on this it will open Sage Pay Interface.",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Home",
+"row": 19,
+"menu": null,
+"subMenu": "GMS Verification",
+"col3": "By clicking on this it will open the interface of HSE website used to validate patient\u2019s GMS number.",
+"shannondoc": "Yes",
+"southdoc": "yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 20,
+"menu": null,
+"subMenu": "Scan Docs",
+"col3": "User can scan and save documnts",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 21,
+"menu": null,
+"subMenu": "Instant Messenger",
+"col3": "Instant Messenger allows text based communication between two or more online users of SPECTRUM.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Home",
+"row": 22,
+"menu": null,
+"subMenu": "Tr. Center Dashboard",
+"col3": "Treatment Centre dashboard interface displays the information about the activities performing in SPECTUM application for the current date in graphical form. The",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 3,
+"menu": "Patient",
+"subMenu": "Add,Edit ad Delete",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 4,
+"menu": null,
+"subMenu": "Search Patient",
+"col3": "Showing a list of all the Patients:\n1.Patient Name\n2. Address\n3. Case No.\n4. Adastra Case No.\n5. Recent Call\n6. Gender\n7. Age\n8. DOB\n9. Mobile No.\n10. Home No.\n",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 5,
+"menu": null,
+"subMenu": "Call Taker",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 6,
+"menu": null,
+"subMenu": "Call Taker Queue",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 7,
+"menu": null,
+"subMenu": "Patient Queue",
+"col3": "Showing a list of all the cases according to their Priority.\n1. Ack\n2. Locked by\n3. Lock\n4. Appt Time\n5. Arrived\n6. Case No\n7. Multi\n8. Priority\n9. Wait Time\n10",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 8,
+"menu": null,
+"subMenu": "Waiting For Despatch",
+"col3": "Showing a list of all the cases to be despatch.\n1. Ack\n2. Locked by\n3. Lock\n4. Appt Time\n5. Arrived\n6. Case No\n7. Multi\n8. Priority\n9. Wait Time\n10. Case Type\n1",
+"shannondoc": "Yes",
+"southdoc": null,
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 9,
+"menu": null,
+"subMenu": "Close Cases",
+"col3": "Showing a list of all the close cases.\n1. Case No \n2. Status\n3. Adastra Case No.\n4. Visit Date\n5. Patient Name \n6. Flap\n7. Medical Caed No.\n8. Insurance Type\n9.",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 10,
+"menu": null,
+"subMenu": "Case Tracking",
+"col3": "Showing a list of cases according to there Case Type. \n1. Case Type\n2. T.Book\n3. Ack\n4. Appt Time\n5. Case No\n6. Priority\n7. Patient Name\n8. Post Code\n9. Address",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 11,
+"menu": null,
+"subMenu": "Case Tracking (View)",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Patient",
+"row": 12,
+"menu": null,
+"subMenu": "Amalgamate",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 13,
+"menu": null,
+"subMenu": "Patient Billing",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 14,
+"menu": null,
+"subMenu": "Search Special Notes",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 15,
+"menu": null,
+"subMenu": "Change Shift Type",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Patient",
+"row": 16,
+"menu": null,
+"subMenu": "GMS Validation",
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 3,
+"menu": "Define Shift",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 4,
+"menu": "Duty Detail",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 5,
+"menu": "Daily List",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 6,
+"menu": "View Duties",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 7,
+"menu": "Staff Time Template",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 8,
+"menu": "TC. Time Template",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 9,
+"menu": "TC. Rota",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 10,
+"menu": "Rota Export",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 11,
+"menu": "Daily List (8 to 9)",
+"subMenu": null,
+"col3": "",
+"shannondoc": "No",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Duty Roster",
+"row": 12,
+"menu": "Rota Sheet (8 to 9)",
+"subMenu": null,
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Communication",
+"row": 3,
+"menu": "Surgery Fax History",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Communication",
+"row": 4,
+"menu": "None Surgery History",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Communication",
+"row": 5,
+"menu": "Message Queue",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Communication",
+"row": 6,
+"menu": "TC. Fax History",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Communication",
+"row": 7,
+"menu": "HL7 History",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Communication",
+"row": 8,
+"menu": "ePrescription History",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 3,
+"menu": "All Lookups",
+"subMenu": "Simple Dropdown",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 4,
+"menu": "Symptons",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 5,
+"menu": "Priority Subcategory",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 6,
+"menu": "Allergies",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 7,
+"menu": "Services",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 8,
+"menu": "Post Codes",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 9,
+"menu": "Medicine",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 10,
+"menu": "Antibiotics",
+"subMenu": null,
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Administration",
+"row": 11,
+"menu": "Antibiotic Family",
+"subMenu": null,
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Administration",
+"row": 12,
+"menu": "Antimicrobial Configuration",
+"subMenu": null,
+"col3": "",
+"shannondoc": "No",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Administration",
+"row": 13,
+"menu": "Survey",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Administration",
+"row": 14,
+"menu": "Questions",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "No",
+"westdoc": "No"
+},
+{
+"sheet": "Administration",
+"row": 15,
+"menu": "Treatment Centre",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 16,
+"menu": "GP Surgery",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 17,
+"menu": "Surgery Configuration",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 18,
+"menu": "Duty Station",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 19,
+"menu": "Hospital",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 20,
+"menu": "Garda Station",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 21,
+"menu": "Nursing Home",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 22,
+"menu": "Healthmail Directory",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 23,
+"menu": "Employer",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "No"
+},
+{
+"sheet": "Administration",
+"row": 24,
+"menu": "Application Configuration",
+"subMenu": "Appointemnt",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 25,
+"menu": null,
+"subMenu": "Communication",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 26,
+"menu": null,
+"subMenu": "Queue Treshold Alerts",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 27,
+"menu": null,
+"subMenu": "Video Consult",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 28,
+"menu": null,
+"subMenu": "Email",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 29,
+"menu": null,
+"subMenu": "Misc",
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 30,
+"menu": "Machine Registration",
+"subMenu": null,
+"col3": "",
+"shannondoc": null,
+"southdoc": null,
+"westdoc": null
+},
+{
+"sheet": "Administration",
+"row": 31,
+"menu": "Special Notes",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 32,
+"menu": "Triage Notes",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 33,
+"menu": "Outcome",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 34,
+"menu": "Logged In users",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 35,
+"menu": "Login History",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 36,
+"menu": "Organization Group",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 37,
+"menu": "Calendar Leaves",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+},
+{
+"sheet": "Administration",
+"row": 38,
+"menu": "IM Group",
+"subMenu": null,
+"col3": "",
+"shannondoc": "Yes",
+"southdoc": "Yes",
+"westdoc": "Yes"
+}
+]
